@@ -19,10 +19,51 @@ const drinks = [
     description: "A mocha is a coffee drink made with espresso and chocolate.",
   },
   {
-    name: "Flat White",
-    price: 7,
+    name: "Espresso",
+    price: 3,
+    description: "An espresso is a coffee drink made by forcing hot water through finely ground coffee beans.",
+  },
+  {
+    name: "Cappuccino",
+    price:5,
     description:
-      "A flat white is a coffee drink made with espresso and steamed milk.",
+      "A cappuccino is a coffee drink made with espresso and steamed milk and topped with foamed milk.",
+  },
+  {
+    name: "Americano",
+    price: 3.25,
+    description:
+      "An americano is a coffee drink made with espresso and hot water.",
+  },
+  {
+    name: "Iced Coffee",
+    price: 4,
+    description:
+      "An iced coffee is a coffee drink made with espresso and ice.",
+  },
+  {
+    name: "Cold Brew",
+    price: 4.5,
+    description:
+      "Cold brew is a coffee drink made by steeping coffee in cold water for 12-24 hours.",
+  },
+  {
+    name: "Hot Chocolate",
+    price: 5.5,
+    description:
+      "Hot chocolate is a chocolate drink made with cocoa and milk.",
+  },
+  {
+    name: "Tea",
+    price: 3.5,
+    description:
+      "Tea is a hot drink made by steeping tea leaves in hot water.",
+  },
+  {
+    name: "Lemonade",
+    price: 2.5,
+    description:
+      "Lemonade is a sweet drink made with lemon juice, sugar, and water.",
   },
 ];
 
